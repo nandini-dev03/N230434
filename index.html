@@ -1,10 +1,270 @@
+
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
-    <title>My First Web Page</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Nandini's personal portfolio website">
+    <title>Nandini | Personal Portfolio</title>
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/script.js" defer></script>
 </head>
-<body>
-    <h1>Hello, Nandini!</h1>
-    <p>This is my first GitHub task.</p>
+
+<body id="top">
+
+    <!-- Header and Navigation -->
+    <header class="header">
+        <nav class="navbar container">
+            <a href="#home" class="logo">Nandini.</a>
+
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#education">Education</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+
+            <button id="themeBtn" class="theme-btn" type="button">
+                Dark Mode
+            </button>
+        </nav>
+    </header>
+
+    <main>
+
+        <!-- Hero Section -->
+        <section id="home" class="hero section">
+            <div class="container hero-content">
+
+                <div class="hero-text">
+                    <p id="greeting" class="greeting">Welcome!</p>
+
+                    <h1>Hi, I'm <span>Nandini</span></h1>
+
+                    <h2>Computer Science Engineering Student</h2>
+
+                    <p>
+                        Passionate about technology, programming
+                        and learning new things. I enjoy building
+                        creative and useful web applications.
+                    </p>
+
+                    <a href="#contact" class="btn">Contact </a>
+                    <a href="#projects" class="btn secondary-btn">
+                        View Projects
+                    </a>
+                </div>
+
+                <div class="hero-image">
+                    <img src="images/profile.jpg"
+                         alt="Profile photograph of Nandini">
+                </div>
+
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section id="about" class="section">
+            <div class="container">
+                <h2 class="section-title">About Me</h2>
+
+                <div class="about-card">
+                    <p>
+                        My name is Nandini. I am pursuing B.Tech
+                        in Computer Science and Engineering at
+                        RGUKT Nuzvid.
+
+                        I am interested in web development,
+                        programming and computer science.
+                        My goal is to improve my technical
+                        knowledge and develop useful projects.
+                    </p>
+
+                    <h3>My Interests</h3>
+
+                    <ul class="interest-list">
+                        <li>Web Development</li>
+                        <li>Programming</li>
+                        <li>Learning New Technologies</li>
+                        <li>Problem Solving</li>
+                    </ul>
+
+                    <h3>My Learning Journey</h3>
+
+                    <ol>
+                        <li>Learn HTML and CSS</li>
+                        <li>Practice JavaScript</li>
+                        <li>Build Web Projects</li>
+                        <li>Improve Programming Skills</li>
+                    </ol>
+                </div>
+            </div>
+        </section>
+
+        <!-- Education Section -->
+        <section id="education" class="section">
+            <div class="container">
+                <h2 class="section-title">My Education</h2>
+
+                <div class="table-wrapper">
+                    <table>
+                        <caption>Educational </caption>
+
+                        <thead>
+                            <tr>
+                                <th>Course</th>
+                                <th>Institute</th>
+                                <th>Status</th>
+                            </tr>
+                        </thead>
+
+                        <tbody>
+                            <tr>
+                                <td>B.Tech CSE</td>
+                                <td>RGUKT Nuzvid</td>
+                                <td>2025-2029</td>
+                            </tr>
+
+                            <tr>
+                                <td>Pre-University Course</td>
+                                <td>RGUKT Nuzvid</td>
+                                <td>2023-2025</td>
+                            </tr>
+
+                            <tr>
+                                <td>SSC</td>
+                                <td>ZPHS-Musunuru</td>
+                                <td>2023</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </section>
+
+        <!-- Skills Section -->
+        <section id="skills" class="section">
+            <div class="container">
+                <h2 class="section-title">Skills</h2>
+
+                <p class="section-description">
+                    Technologies I am learning and practicing.
+                </p>
+
+                <div id="skillsContainer" class="skills-grid">
+                    <!-- Skills generated using JavaScript -->
+                </div>
+            </div>
+        </section>
+
+        <!-- Projects Section -->
+        <section id="projects" class="section">
+            <div class="container">
+                <h2 class="section-title"> Projects</h2>
+
+                <div id="projectsContainer" class="projects-grid">
+                    <!-- Project cards generated using JavaScript -->
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="section">
+            <div class="container">
+                <h2 class="section-title">Contact </h2>
+
+                <div class="contact-card">
+
+                    <form id="contactForm" action="#" method="post">
+
+                        <label for="name">Your Name</label>
+                        <input type="text"
+                               id="name"
+                               name="name"
+                               placeholder="Enter your name"
+                               required>
+
+                        <label for="email">Your Email</label>
+                        <input type="email"
+                               id="email"
+                               name="email"
+                               placeholder="Enter your email"
+                               required>
+
+                        <label for="msg">Your Message</label>
+                        <textarea id="msg"
+                                  name="msg"
+                                  rows="5"
+                                  placeholder="Write your message"
+                                  required></textarea>
+
+                        <button type="submit" class="btn">
+                            Send Message
+                        </button>
+
+                        <p id="formMsg" aria-live="polite"></p>
+
+                    </form>
+
+                    <div class="social-links">
+                        <a href="mailto:your-email@example.com">
+                            Email Me
+                        </a>
+
+                        <a href="https://github.com/nandini-dev03"
+                           target="_blank"
+                           rel="noopener noreferrer">
+                            GitHub
+                        </a>
+
+                        <a href="https://www.linkedin.com/"
+                           target="_blank"
+                           rel="noopener noreferrer">
+                            LinkedIn
+                        </a>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- Campus Map -->
+        <section id="campus" class="section">
+            <div class="container">
+                <h2 class="section-title"> College</h2>
+
+                <p>RGUKT Nuzvid</p>
+
+                <iframe
+                    src="https://www.openstreetmap.org/export/embed.html?bbox=80.80%2C16.75%2C80.90%2C16.82&layer=mapnik"
+                    title="RGUKT Nuzvid campus map"
+                    width="100%"
+                    height="300"
+                    loading="lazy">
+                </iframe>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p>
+                &copy; <span id="year"></span> Nandini.
+                All Rights Reserved.
+            </p>
+
+            <a href="#top">Back to Top ↑</a>
+        </div>
+    </footer>
+
+    <button id="backToTop" type="button" aria-label="Back to top">
+        ↑
+    </button>
+
 </body>
 </html>
+
