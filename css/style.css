@@ -155,13 +155,26 @@ body.dark {
     margin-bottom: 25px;
 }
 
-.hero-image img {
+
+/* Profile Image Styling */
+.hero-image {
     width: 260px;
     height: 260px;
-    object-fit: cover;
     border-radius: 50%;
+    overflow: hidden;
+    flex-shrink: 0;
     border: 5px solid var(--primary);
 }
+
+.hero-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center 5%;
+    transform: scale(1.05);
+    border-radius: 50%;
+}
+
 
 /* Buttons */
 .btn {

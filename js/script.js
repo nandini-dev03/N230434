@@ -1,17 +1,8 @@
 
-// ==========================================
-// 1. Welcome Alert
-// ==========================================
-
 if (!sessionStorage.getItem("welcomeShown")) {
     alert("Welcome to Nandini's Personal Portfolio!");
     sessionStorage.setItem("welcomeShown", "true");
 }
-
-
-// ==========================================
-// 2. Time-Based Greeting
-// ==========================================
 
 const hour = new Date().getHours();
 
@@ -28,18 +19,8 @@ if (hour < 12) {
 document.getElementById("greeting").textContent =
     greeting + "! Welcome to my portfolio.";
 
-    
-// ==========================================
-// 3. Automatically Update Footer Year
-// ==========================================
-
 document.getElementById("year").textContent =
     new Date().getFullYear();
-
-
-// ==========================================
-// 4. Dark and Light Theme Toggle
-// ==========================================
 
 const themeBtn = document.getElementById("themeBtn");
 
@@ -54,11 +35,6 @@ themeBtn.addEventListener("click", function () {
     }
 
 });
-
-
-// ==========================================
-// 5. Generate Skills Using JavaScript Array
-// ==========================================
 
 const skills = [
     "HTML5",
@@ -83,11 +59,6 @@ skills.forEach(function (skill) {
     skillsContainer.appendChild(card);
 
 });
-
-
-// ==========================================
-// 6. Generate Project Cards Using Array
-// ==========================================
 
 const projects = [
 
@@ -156,11 +127,6 @@ projects.forEach(function (project) {
 
 });
 
-
-// ==========================================
-// 7. Confirm Before Opening External Project
-// ==========================================
-
 projectsContainer.addEventListener("click", function (event) {
 
     const link = event.target.closest(".project-link");
@@ -180,11 +146,6 @@ projectsContainer.addEventListener("click", function (event) {
     }
 
 });
-
-
-// ==========================================
-// 8. Contact Form Validation
-// ==========================================
 
 const contactForm =
     document.getElementById("contactForm");
@@ -248,11 +209,6 @@ contactForm.addEventListener("submit", function (event) {
     }
 
 });
-
-
-// ==========================================
-// 9. Back to Top Button
-// ==========================================
 
 const backToTop =
     document.getElementById("backToTop");
